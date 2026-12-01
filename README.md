@@ -1,6 +1,6 @@
 ## Charles Shaw
 
-**Solutions & Platform Engineer · Founder, CASI IT Solutions** · Leduc, AB (Edmonton area) · open to work, on-site or remote
+**Automation & Platform Engineer · Founder, CASI IT Solutions** · Leduc, AB (Edmonton area) · open to work, on-site or remote
 
 I build and run a production SaaS platform that small businesses run their whole operation on, and before that spent six-plus years in enterprise and MSP IT. If a task gets done twice by hand, the third time it's a script.
 
@@ -12,6 +12,9 @@ I build and run a production SaaS platform that small businesses run their whole
 - Operations and security: red/green deploys with one-command rollback, encrypted off-site backups, Cloudflare, row-level security, fail2ban, a capture-only honeypot
 - Human-directed, AI-assisted development with Claude Code, guarded by 1,000+ automated tests
 
-**Before: enterprise and MSP IT (2018 to 2026)** at NetGenius Inc. and Mphasis Inc.: servers and virtualization, Active Directory and access control, SQL-backed applications, cloud (Azure, AWS, GCP), and Python/Bash automation, including a device-onboarding pipeline that took each laptop from 60 minutes to 5.
+**Before: MSP and enterprise IT (2018 to 2026)**
+- **NetGenius (MSP), two stints:** systems and automation for city governments (police, fire, utilities) and fintech clients: 500+ users, 30+ servers, pfSense firewalls, VPNs and VLANs across 5 sites, Active Directory and Microsoft 365 with MFA, Tier 1-3 and on-call
+- Built a hands-off new-hire onboarding pipeline for 3 clients (Google Drive to JumpCloud and Jamf, laptop provisioned with department apps, shipping label printed): 60 minutes per device down to 5
+- **Mphasis:** IT technical support for a 1,000+ user enterprise
 
 **Résumé:** https://chuckdeezay.github.io/Resume/ · **Email:** Charles.shaw1987@outlook.com
